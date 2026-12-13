@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Abyss Ledger — a roguelike deckbuilder</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="sea" aria-hidden="true">
+  <div class="ray ray-a"></div><div class="ray ray-b"></div><div class="ray ray-c"></div>
+  <div id="bubbles"></div>
+  <div class="wreck wreck-a">⚓</div><div class="wreck wreck-b">🪸</div><div class="wreck wreck-c">🐚</div>
+</div>
+
+<header id="hud">
+  <div class="brand"><span class="brand-mark">◈</span> ABYSS LEDGER
+    <small>roguelike deckbuilder · salvage the drowned vault</small>
+  </div>
+  <div class="hud-stats">
+    <span class="pill hp-pill" title="Hull / health">♥ <b id="hud-hp">72/72</b></span>
+    <span class="pill" title="Salvage gold">⬢ <b id="hud-gold">99</b> gold</span>
+    <span class="pill" title="Cards in your deck">🂠 Deck <b id="hud-deck">10</b></span>
+    <span class="pill" title="Depth reached">▼ Depth <b id="hud-depth">0</b></span>
+    <span class="pill relic-pill" id="hud-relics" title="Relics">✦ no relics yet</span>
+    <button id="btn-deck" class="hud-btn" title="View deck (D)">Deck</button>
+    <button id="btn-help" class="hud-btn" title="How to play (H)">?</button>
+    <button id="btn-sound" class="hud-btn" title="Toggle sound">♪</button>
+  </div>
+</header>
+
+<main id="stage"></main>
+
+<div id="overlay" hidden>
+  <div id="overlay-card">
+    <button id="overlay-close" aria-label="Close">✕</button>
+    <div id="overlay-body"></div>
+  </div>
+</div>
+
+<div id="toast" role="status"></div>
+
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
